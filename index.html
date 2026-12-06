@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="Temukan semua dunia Aka'aito Akiraly_ Zeen — YouTube, X, Instagram, Wattpad, dan Discord.">
+  <title>Aka'aito Akiraly_ Zeen — Links</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #10100f; --panel: rgba(28, 29, 25, .82); --ink: #fff9e9;
+      --muted: #b8b5a9; --orange: #ffab16; --green: #34df68;
+      --red: #ff4b55; --teal: #12d8ae; --line: rgba(255,255,255,.11);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--ink); font-family: "DM Sans", sans-serif;
+      background:
+        radial-gradient(ellipse at 12% 10%, rgba(255,171,22,.13), transparent 34rem),
+        radial-gradient(ellipse at 90% 60%, rgba(18,216,174,.10), transparent 32rem),
+        radial-gradient(ellipse at 50% 100%, rgba(52,223,104,.08), transparent 30rem),
+        var(--bg);
+      display: flex; justify-content: center; padding: 42px 18px 28px; overflow-x: hidden;
+    }
+    body::before {
+      content: ""; position: fixed; inset: 0; pointer-events: none; opacity: .15;
+      background-image: radial-gradient(rgba(255,255,255,.5) .65px, transparent .65px);
+      background-size: 22px 22px; mask-image: linear-gradient(to bottom, black, transparent 85%);
+    }
+    .wrap { width: min(100%, 510px); position: relative; z-index: 1; }
+    .topline { display:flex; justify-content:space-between; align-items:center; margin: 0 4px 22px; }
+    .brand { font: 700 11px "Space Grotesk", sans-serif; letter-spacing: .2em; color: var(--orange); text-transform: uppercase; }
+    .status { display:flex; align-items:center; gap:7px; color:var(--muted); font-size:11px; letter-spacing:.08em; text-transform:uppercase; }
+    .dot { width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green); }
+    .brand-logo { display:block; width:min(100%, 430px); height:auto; max-height:150px; object-fit:contain; margin:0 auto 18px; }
+    .profile {
+      position: relative; overflow:hidden; text-align:center; padding: 24px 25px 27px;
+      border:1px solid var(--line); border-radius:28px;
+      background: linear-gradient(145deg, rgba(255,171,22,.10), transparent 42%), var(--panel);
+      box-shadow: 0 24px 80px rgba(0,0,0,.35); backdrop-filter: blur(16px);
+    }
+    .profile::after { content:""; position:absolute; width:210px;height:210px; border:1px solid rgba(255,171,22,.13); border-radius:50%; top:-145px;right:-65px; }
+    .avatar-ring {
+      width: 176px; height:176px; margin:0 auto 18px; border-radius:50%; padding:5px;
+      background: conic-gradient(from 25deg, var(--orange), var(--red), var(--teal), var(--green), var(--orange));
+      box-shadow: 0 0 34px rgba(255,171,22,.18);
+    }
+    .avatar { width:100%;height:100%;display:block;object-fit:cover;object-position:center 25%;border-radius:50%;border:4px solid #171713;background:#080808; }
+    h1 { margin:0; font:700 clamp(24px, 6vw, 31px) "Space Grotesk", sans-serif; letter-spacing:-.055em; line-height:1.12; }
+    .aka { color:var(--orange); }
+    .subtitle { margin:10px 0 0; color:var(--muted); font-size:13px; line-height:1.7; }
+    .tagline { display:inline-flex; gap:7px; align-items:center; margin-top:18px; padding:8px 13px; border:1px solid rgba(255,171,22,.25); border-radius:99px; color:#ffe0a0; background:rgba(255,171,22,.07); font-size:11px; letter-spacing:.04em; }
+    .section-head { display:flex; align-items:center; gap:12px; margin:25px 5px 12px; color:var(--muted); font:700 10px "Space Grotesk",sans-serif; letter-spacing:.2em; text-transform:uppercase; }
+    .section-head::after { content:""; height:1px; flex:1; background:var(--line); }
+    .links { display:grid; gap:10px; }
+    .link {
+      display:flex; align-items:center; gap:14px; min-height:69px; padding:12px 15px;
+      color:var(--ink); text-decoration:none; border:1px solid var(--line); border-radius:17px;
+      background:rgba(28,29,25,.78); transition: transform .2s ease, border-color .2s ease, background .2s ease;
+      position:relative; overflow:hidden;
+    }
+    .link:hover { transform:translateY(-3px); border-color:var(--accent); background:rgba(42,43,36,.94); }
+    .link:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+    .icon {
+      width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:13px;
+      color:var(--accent);background:color-mix(in srgb, var(--accent) 13%, transparent);
+    }
+    .icon svg { width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round; }
+    .link-copy { min-width:0; flex:1; }
+    .link-title { display:block; font-weight:700; font-size:14px; }
+    .link-desc { display:block; margin-top:3px; color:var(--muted); font-size:11px; }
+    .arrow { color:#77766e; font-size:19px; transition:transform .2s; }
+    .link:hover .arrow { color:var(--accent); transform:translateX(3px); }
+    .featured { border-color:rgba(255,75,85,.36); background:linear-gradient(100deg,rgba(255,75,85,.12),rgba(28,29,25,.8) 55%); }
+    .featured .link-title::after { content:" ✦"; color:var(--orange); font-size:11px; }
+    .footer { text-align:center; color:#77766e; font-size:10px; line-height:1.8; margin:25px 0 0; letter-spacing:.06em; }
+    .footer strong { color:var(--orange); font-weight:600; }
+    @media (max-width:390px) { body{padding:24px 13px;} .profile{padding:25px 17px;} .avatar-ring{width:150px;height:150px;} }
+    @media (prefers-reduced-motion: reduce) { *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;} }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topline">
+      <span class="brand">✦ Creator's Corner</span>
+      <span class="status"><i class="dot"></i> All links in one place</span>
+    </div>
+
+    <section class="profile" aria-label="Profil kreator">
+      <img class="brand-logo" src="assets/logo.png" alt="Logo Aka'aito Akiraly Zeen">
+      <div class="avatar-ring"><img class="avatar" src="assets/avatar.png" alt="Avatar Aka'aito Akiraly Zeen"></div>
+      <h1><span class="aka">Aka'aito</span><br>Akiraly_ Zeen</h1>
+      <p class="subtitle">Welcome to my little corner of the internet!<br>Temukan karya, cerita, dan komunitasku di sini.</p>
+      <div class="tagline">✧ Stay curious, stay wonderful ✧</div>
+    </section>
+
+    <div class="section-head">Explore my world</div>
+    <nav class="links" aria-label="Social media dan komunitas">
+      <a class="link featured" style="--accent:#ff555d" href="https://youtube.com/@akaitoakiraly?si=PxqE2yUjBDbjW1sB" target="_blank" rel="noopener noreferrer">
+        <span class="icon"><svg viewBox="0 0 24 24"><path d="M22 12s0-3.4-.44-5.02a2.6 2.6 0 0 0-1.83-1.83C18.1 4.7 12 4.7 12 4.7s-6.1 0-7.73.45a2.6 2.6 0 0 0-1.83 1.83C2 8.6 2 12 2 12s0 3.4.44 5.02a2.6 2.6 0 0 0 1.83 1.83c1.63.45 7.73.45 7.73.45s6.1 0 7.73-.45a2.6 2.6 0 0 0 1.83-1.83C22 15.4 22 12 22 12Z"/><path d="m10 15.2 5-3.2-5-3.2v6.4Z"/></svg></span>
+        <span class="link-copy"><span class="link-title">YouTube</span><span class="link-desc">Video, konten, dan perjalanan kreatifku</span></span><span class="arrow">›</span>
+      </a>
+      <a class="link" style="--accent:#f4f0e5" href="https://x.com/akirakaitow1" target="_blank" rel="noopener noreferrer">
+        <span class="icon"><svg viewBox="0 0 24 24"><path d="M4 4 20 20M20 4 4 20"/><path d="M4 4h4l12 16h-4L4 4Z"/></svg></span>
+        <span class="link-copy"><span class="link-title">X / Twitter</span><span class="link-desc">Updates, thoughts, and random things</span></span><span class="arrow">›</span>
+      </a>
+      <a class="link" style="--accent:#e98bb4" href="https://www.instagram.com/akiralyzeen?dmpr=dTloamU5aWVhaTNk" target="_blank" rel="noopener noreferrer">
+        <span class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></span>
+        <span class="link-copy"><span class="link-title">Instagram</span><span class="link-desc">Moments, visuals, and daily updates</span></span><span class="arrow">›</span>
+      </a>
+      <a class="link" style="--accent:#45df86" href="https://www.wattpad.com/user/Akiralyzeen?utm_source=android&utm_medium=link&utm_campaign=invitefriends" target="_blank" rel="noopener noreferrer">
+        <span class="icon"><svg viewBox="0 0 24 24"><path d="M5 3.5h14v17H5z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></span>
+        <span class="link-copy"><span class="link-title">Wattpad</span><span class="link-desc">Stories and written creations</span></span><span class="arrow">›</span>
+      </a>
+      <a class="link" style="--accent:#8ea8ff" href="https://discord.gg/SbQeCD7gk" target="_blank" rel="noopener noreferrer">
+        <span class="icon"><svg viewBox="0 0 24 24"><path d="M7 7.5a14 14 0 0 1 10 0l2 10a13 13 0 0 1-4 2l-1-1.5M7 7.5l-2 10a13 13 0 0 0 4 2L10 18"/><path d="M8.5 14.5h.01M15.5 14.5h.01M8 10.5a14 14 0 0 1 8 0"/></svg></span>
+        <span class="link-copy"><span class="link-title">Discord Community</span><span class="link-desc">Join the community and say hello!</span></span><span class="arrow">›</span>
+      </a>
+    </nav>
+
+    <p class="footer">MADE WITH <strong>✦</strong> FOR <strong>AKA'AITO AKIRALY_ ZEEN</strong><br>Thanks for stopping by ♡</p>
+  </main>
+</body>
+</html>
