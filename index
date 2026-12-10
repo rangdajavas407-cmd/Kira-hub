@@ -11,13 +11,7 @@
       display: grid; place-items: center; cursor: pointer; border-radius: 50%;
       background: rgba(10,26,16,.6); border: 1px solid rgba(182,240,106,.35); color: #e4ffb8; backdrop-filter: blur(8px);
       transition: transform .2s ease, background .2s ease; }
-    #themeBtn:hover { transform: scale(1.06); }
-    #themeBtn:focus-visible { outline: 2px solid #b6f06a; outline-offset: 3px; }
-    #themeBtn svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-    #themeBtn .sun { display: none; }
-    #themeBtn.is-light .moon { display: none; }
-    #themeBtn.is-light .sun { display: block; }
-    #themeBtn.is-light { top: 16px; right: 72px; background: rgba(255,255,255,.75); border-color: rgba(229,57,75,.3); color: #c9303f; }
+  }
   </style>
 </head>
 <body>
